@@ -1,5 +1,7 @@
 # @vectosolve/mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-vectosolve-vectosolve-mcp-a38e4d48/badge.svg)](https://www.tensorblock.co/mcp/servers/github-vectosolve-vectosolve-mcp-a38e4d48)
+
 [VectoSolve](https://vectosolve.com) MCP Server — use AI image tools (vectorize, remove background, upscale, generate logos) directly from Claude Code, Cursor, Windsurf, and other MCP-compatible clients.
 
 ## Hosted remote server (no API key)
